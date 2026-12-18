@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.tmp/
+.wordmathtype-*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal documents, local settings and logs
+*.doc
+*.docx
+*.docm
+*.dotx
+*.dotm
+*.pdf
+*.log
+*.wmt-tmp
+~$*
+runs/
+.env
+.env.*
+.venv/
+*.zip
+# Supplied locally by the user
+/assets/OMML2MML.XSL
