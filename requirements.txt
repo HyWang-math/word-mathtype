@@ -1,0 +1,2 @@
+# Python 3.10+ is required by the bundled latex2mathml 3.81.1.
+lxml>=4.9
