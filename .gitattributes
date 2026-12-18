@@ -1,0 +1,4 @@
+* text=auto
+*.png binary
+scripts/vendor/** -text
+assets/*.txt -text
